@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenGS</string>
+    <string name="tile_label">OpenGS</string>
+    <string name="status_on">Açık</string>
+    <string name="status_off">Kapalı</string>
+    <string name="tile_subtitle_setup">Kurulum</string>
+    <string name="tap_to_toggle">Gri tonlamayı açıp kapatmak için dokunun</string>
+    <string name="tap_to_grant">Başlamak için aşağıdan izin verin</string>
+    <string name="zen_permission_title">Tek dokunuşla izin</string>
+    <string name="zen_permission_hint">Bilgisayar veya ADB gerekmez. Açılan sistem ekranında OpenGS\'ye izin vermeniz yeterli; bildirimleriniz ve aramalarınız sessize alınmaz.</string>
+    <string name="grant_access_button">İzin Ver</string>
+    <string name="toast_enable_in_settings">Açılan listeden OpenGS iznini açın</string>
+    <string name="toast_toggle_failed">Gri tonlama değiştirilemedi</string>
+    <string name="permission_title">Tek seferlik ADB izni gerekli</string>
+    <string name="permission_hint">Android 7–14 sürümlerinde şu ADB komutuyla bir kez izin verin:</string>
+    <string name="copy_command">Komutu kopyala</string>
+    <string name="toast_copied">Komut kopyalandı</string>
+    <string name="toast_permission_needed">Önce gerekli izni verin</string>
+    <string name="add_tile_button">Kontrol Merkezine Ekle</string>
+    <string name="toast_tile_added">Kontrol Merkezine eklendi</string>
+    <string name="toast_tile_already_added">Zaten Kontrol Merkezinde</string>
+</resources>

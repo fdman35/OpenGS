@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#0A0A0A</color>
+    <color name="ink_primary">#F5F5F5</color>
+    <color name="ink_secondary">#9A9A9A</color>
+    <color name="ink_on_active">#0A0A0A</color>
+    <color name="surface">#181818</color>
+    <color name="stroke">#2C2C2C</color>
+    <color name="ripple">#33FFFFFF</color>
+    <color name="ripple_on_active">#1F000000</color>
+</resources>
